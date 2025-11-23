@@ -10,7 +10,7 @@
     - If a file with the same name (e.g., lq_<filename>.jpg) already exists, it will be silently overwritten.
 
 
-## Environment Setup
+## Environment Setup (macOS)
 
 Install brew - [How to Install Homebrew on a Mac](https://ralphjsmit.com/install-homebrew-macos)
 
